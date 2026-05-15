@@ -1,0 +1,92 @@
+[
+  {
+    "drawing_id": "synth_000",
+    "disk_iou": 0.9942926812029543,
+    "precision": 0.05056179775280899,
+    "recall": 0.47368421052631576,
+    "grouping_ari": 0.7692307692307693,
+    "n_true": 19,
+    "n_pred": 178
+  },
+  {
+    "drawing_id": "synth_001",
+    "disk_iou": 0.992038941685496,
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "grouping_ari": NaN,
+    "n_true": 3,
+    "n_pred": 1
+  },
+  {
+    "drawing_id": "synth_002",
+    "disk_iou": 0.988014120139758,
+    "precision": 1.0,
+    "recall": 0.5384615384615384,
+    "grouping_ari": 0.27586206896551724,
+    "n_true": 13,
+    "n_pred": 7
+  },
+  {
+    "drawing_id": "synth_003",
+    "disk_iou": 0.9951333946320504,
+    "precision": 0.0,
+    "recall": 0.0,
+    "grouping_ari": NaN,
+    "n_true": 0,
+    "n_pred": 0
+  },
+  {
+    "drawing_id": "synth_004",
+    "disk_iou": 0.9919950184462067,
+    "precision": 1.0,
+    "recall": 0.875,
+    "grouping_ari": 0.47761194029850745,
+    "n_true": 8,
+    "n_pred": 7
+  },
+  {
+    "drawing_id": "synth_005",
+    "disk_iou": 0.995523073627858,
+    "precision": 0.0070921985815602835,
+    "recall": 0.5,
+    "grouping_ari": NaN,
+    "n_true": 2,
+    "n_pred": 141
+  },
+  {
+    "drawing_id": "synth_006",
+    "disk_iou": 0.9921570809439081,
+    "precision": 0.029850746268656716,
+    "recall": 1.0,
+    "grouping_ari": 1.0,
+    "n_true": 4,
+    "n_pred": 134
+  },
+  {
+    "drawing_id": "synth_007",
+    "disk_iou": 0.9873502549196185,
+    "precision": 1.0,
+    "recall": 1.0,
+    "grouping_ari": NaN,
+    "n_true": 1,
+    "n_pred": 1
+  },
+  {
+    "drawing_id": "synth_008",
+    "disk_iou": 0.9921722113502935,
+    "precision": 0.0,
+    "recall": 0.0,
+    "grouping_ari": NaN,
+    "n_true": 0,
+    "n_pred": 0
+  },
+  {
+    "drawing_id": "synth_009",
+    "disk_iou": 0.9905967382351916,
+    "precision": 0.1,
+    "recall": 0.3157894736842105,
+    "grouping_ari": 0.6341463414634146,
+    "n_true": 19,
+    "n_pred": 60
+  }
+]

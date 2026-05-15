@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/*.png
+data/ground_truth/*.json
+data/manifest.csv
+outputs/per_drawing/
+outputs/run.log
+.venv/

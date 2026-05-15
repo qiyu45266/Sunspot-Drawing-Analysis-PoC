@@ -1,0 +1,9 @@
+{
+  "n_drawings": 10,
+  "mean_disk_iou": 0.9919273515183337,
+  "mean_precision": 0.4187504742603025,
+  "mean_recall": 0.5036268556005398,
+  "mean_ari": 0.6313702239916418,
+  "total_spots_true": 69,
+  "total_spots_pred": 529
+}
